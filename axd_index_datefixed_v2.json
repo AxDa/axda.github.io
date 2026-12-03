@@ -34036,7 +34036,26 @@
    "cluster": "documents",
    "size": 100000,
    "type": "doc"
-}, 
+},
+{
+    "title": "2026_Untitled_60_document_wk49_30112026_p1.pdf",
+    "url": "https://axda.github.io/2026_Untitled_60_document_wk49_30112026_p1.pdf",
+    "thumbnail": "https://axda.github.io/waveform_thumbnails/1_nvidia_jensen_huang_house_commitee_jp_times_03122026_v0_2.png2026_Untitled_60_document_wk49_30112026_p1.pdf",
+    "tags": [
+      "Nvidia",
+      "Jensen_Huang",
+      "House_commitee",
+      "John_Penaer",
+      "Times",
+      "03122026",
+      "blu_index_entries_Pc16.json"
+    ],
+    "date": "2026-12-03",
+    "motif": "Tour",
+    "cluster": "signal",
+    "size": 6431892,
+    "type": "pdf"
+},
 {
     "title": "1_nvidia_jensen_huang_house_commitee_jp_times_03122026_v0.2.mp3",
     "url_pages": "https://axda.github.io/1_nvidia_jensen_huang_house_commitee_jp_times_03122026_v0.2.mp3",
