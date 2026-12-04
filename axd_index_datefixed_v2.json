@@ -34077,5 +34077,22 @@
     "cluster": "signal",
     "size": 9342893,
     "type": "mp3"
+},
+{
+    "title": "1_Life_its_a_wonderful_gap_04122026_times_.mp3",
+    "url_pages": "https://axda.github.io/1_Life_its_a_wonderful_gap_04122026_times_.mp3",
+    "url_raw": "https://raw.githubusercontent.com/AxDa/Blu/master/1_Life_its_a_wonderful_gap_04122026_times_.mp3",
+    "thumbnail_pages": "https://axda.github.io/waveform_thumbnails/1_Life_its_a_wonderful_gap_04122026_times_.mp3.png",
+    "thumbnail_raw": "https://raw.githubusercontent.com/AxDa/Blu/master/waveform_thumbnails/1_Life_its_a_wonderful_gap_04122026_times_.mp3.png",
+    "tags": [
+      "Life_its_a_wonderful_gap",
+      "04122026",
+      "times"
+    ],
+    "date": "2026-12-04",
+    "motif": "civic decay",
+    "cluster": "aire",
+    "size": 2590345,
+    "type": "mp3"
   }
 ]
