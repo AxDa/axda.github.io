@@ -34187,5 +34187,28 @@
   "cluster": "signal",
   "size": 1909685,  
   "type": "png"
-}
+},
+{
+    "title": "1_Desert_Island_Yoga_Panbanissha_peter_gabriel_laura_lavern_R4_2010_06122026_v0.1.mp3",
+    "url_pages": "https://axda.github.io/1_Desert_Island_Yoga_Panbanissha_peter_gabriel_laura_lavern_R4 2010_06122026_v0.1.mp3",
+    "url_raw": "https://raw.githubusercontent.com/AxDa/Blu/master/1_Desert_Island_Yoga_Panbanissha_peter_gabriel_laura_lavern_R4_2010_06122026_v0.1.mp3",
+    "thumbnail_pages": "https://axda.github.io/waveform_thumbnails/1_Desert_Island_Yoga_Panbanissha_peter_gabriel_laura_lavern_R4_2010_06122026_v0.1.mp3.png",
+    "thumbnail_raw": "https://raw.githubusercontent.com/AxDa/Blu/master/waveform_thumbnails/1_Desert_Island_Yoga_Panbanissha_peter_gabriel_laura_lavern_R4_2010_06122026_v0_1.mp3.png",
+    "tags": [
+      "Desert_Island_earth",
+      "Yoga",
+      "Panbanissha",
+      "peter_gabriel",
+      "laura_lavern",
+      "R4",
+      "2010",
+      "06122026"
+    ],
+    "date": "2026-12-06",
+    "motif": "civic decay",
+    "cluster": "aire",
+    "size": 8429234,
+    "type": "mp3"
+  }
+
 ]
