@@ -34505,6 +34505,77 @@
     "cluster": "signal",
     "size": 1549626,
     "type": "mp3"
-}
+},
+  {
+    "title": "1_frankie_valley_four_seasons_kait_borsay_times_21122026_v0.1.mp3",
+    "url": "https://axda.github.io/Thea/1_frankie_valley_four_seasons_kait_borsay_times_21122026_v0.1.mp3",
+    "thumbnail": "https://axda.github.io/Thea/waveform_thumbnails/1_frankie_valley_four_seasons_kait_borsay_times_21122026_v0_1.png",
+    "tags": [
+      "Frankie_Valley",
+      "Four_Seasons",
+      "Kait_Borsay",
+      "Times",
+      "21122026",
+      "blu_index_entries_Pc17a.json"
+    ],
+    "date": "2026-12-21",
+    "motif": "Tour",
+    "cluster": "signal",
+    "size": 595843,
+    "type": "mp3"
+  },
+  {
+    "title": "1_met_emily_maitless_secrets_lies_c4_19122026.mp3",
+    "url": "https://axda.github.io/Thea/1_met_emily_maitless_secrets_lies_c4_19122026.mp3",
+    "thumbnail": "https://axda.github.io/Thea/waveform_thumbnails/1_met_emily_maitless_secrets_lies_c4_19122026.png",
+    "tags": [
+      "Met",
+      "Emily_Maitless",
+      "Secrets_Lies",
+      "C4",
+      "19122026",
+      "blu_index_entries_Pc19.json"
+    ],
+    "date": "2026-12-23",
+    "motif": "Tour",
+    "cluster": "signal",
+    "size": 806913,
+    "type": "mp3"
+  },
+  {
+    "title": "1_pm_andy_burnham_carol_walker_times_radio_0100_23122026_v0.2.mp3",
+    "url": "https://axda.github.io/Thea/1_pm_andy_burnham_carol_walker_times_radio_0100_23122026_v0.2.mp3",
+    "thumbnail": "https://axda.github.io/Thea/waveform_thumbnails/1_pm_andy_burnham_carol_walker_times_radio_0100_23122026_v0_2.png",
+    "tags": [
+      "Times",
+      "PM",
+      "Andy_Burnham",
+      "Carol_Walker",
+      "Times_Radio",
+      "23122026",
+      "blu_index_entries_Pc17.json"
+    ],
+    "date": "2026-12-23",
+    "motif": "Tour",
+    "cluster": "signal",
+    "size": 2149816,
+    "type": "mp3"
+  },
+  {
+    "title": "1_clint_eastwood_times_23122026_v0_2_times.mp3",
+    "url": "https://axda.github.io/Thea/1_clint_eastwood_times_23122026_v0_2_times.mp3",
+    "thumbnail": "https://axda.github.io/Thea/waveform_thumbnails/1_clint_eastwood_times_23122026_v0_2_times.png",
+    "tags": [
+      "Clint_Eastwood",
+      "Times",
+      "23122026",
+      "blu_index_entries_Pc18.json"
+    ],
+    "date": "2026-12-23",
+    "motif": "Tour",
+    "cluster": "signal",
+    "size": 2168624,
+    "type": "mp3"
+  }
 
 ]
