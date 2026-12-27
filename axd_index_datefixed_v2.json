@@ -34636,6 +34636,24 @@
     "cluster": "aire",
     "size": 3151528,
     "type": "png"
-}
+},
+{
+    "title": "1_absolute_country_sky_news_2000_utc_27122026_v0_1.mp3",
+    "url": "https://axda.github.io/Thea/1_absolute_country_sky_news_2000_utc_27122026_v0_1.mp3",
+    "thumbnail": "https://axda.github.io/Thea/waveform_thumbnails/1_absolute_country_sky_news_2000_utc_27122026_v0_1.png",
+    "tags": [
+      "absolute_country",
+      "sky_news",
+      "2000_utc",
+      "27122026",
+      "21122026",
+      "blu_index_entries_Pc17a.json"
+    ],
+    "date": "2026-12-27",
+    "motif": "Tour",
+    "cluster": "signal",
+    "size": 836588,
+    "type": "mp3"
+  }
 
 ]
